@@ -1,4 +1,4 @@
-function rleEncode(str) {
+export function rleEncode(str) {
   if (typeof str !== 'string' || str.length === 0) {
     return '';
   }
