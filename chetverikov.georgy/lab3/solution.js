@@ -1,4 +1,4 @@
-function findPairsWithSum(arr, sum) {
+export function findPairsWithSum(arr, sum) {
   if (!Array.isArray(arr) || typeof sum !== 'number') {
     return [];
   }
