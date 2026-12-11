@@ -10,8 +10,12 @@ import LoginPage from './pages/LoginPage';
 
 function ProtectedRoute({children}) {
   const {isAuth, loading} = useAuth();
-  if (loading) return null;
-  if (!isAuth) return <Navigate to="/login" replace />;
+  if (loading) {
+    return null;
+  }
+  if (!isAuth) {
+    return <Navigate to="/login" replace />;
+  }
   return children;
 }
 

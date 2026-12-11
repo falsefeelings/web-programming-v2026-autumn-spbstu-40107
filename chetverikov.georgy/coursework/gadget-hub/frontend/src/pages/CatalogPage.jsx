@@ -82,10 +82,12 @@ export default function CatalogPage() {
       appliedFilters.priceTo !== '' ? Number(appliedFilters.priceTo) : null;
 
     const filtered = goods.filter((item) => {
-      if (minP !== null && !Number.isNaN(minP) && item.price < minP)
+      if (minP !== null && !Number.isNaN(minP) && item.price < minP) {
         return false;
-      if (maxP !== null && !Number.isNaN(maxP) && item.price > maxP)
+      }
+      if (maxP !== null && !Number.isNaN(maxP) && item.price > maxP) {
         return false;
+      }
       if (
         appliedFilters.categories.length > 0 &&
         !appliedFilters.categories.includes(item.category)
@@ -133,7 +135,9 @@ export default function CatalogPage() {
 
   // Логика пагинации по п. 4.4.3: если страниц > 3, выводим 1, 2, 3, ..., N
   const renderPagination = () => {
-    if (totalPages <= 1) return null;
+    if (totalPages <= 1) {
+      return null;
+    }
 
     const pages =
       totalPages > 3

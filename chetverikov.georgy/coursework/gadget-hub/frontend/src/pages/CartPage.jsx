@@ -83,7 +83,9 @@ export default function CartPage() {
   };
 
   const askDeleteSelected = () => {
-    if (selectedIds.length === 0) return;
+    if (selectedIds.length === 0) {
+      return;
+    }
     setDeleteDialog({
       open: true,
       ids: selectedIds,
@@ -409,8 +411,9 @@ export default function CartPage() {
                         value={phone}
                         onChange={(e) => {
                           setPhone(e.target.value);
-                          if (formErrors.phone)
+                          if (formErrors.phone) {
                             setFormErrors((p) => ({...p, phone: false}));
+                          }
                         }}
                       />
                       {formErrors.phone && (
@@ -468,8 +471,9 @@ export default function CartPage() {
                         value={address}
                         onChange={(e) => {
                           setAddress(e.target.value);
-                          if (formErrors.address)
+                          if (formErrors.address) {
                             setFormErrors((p) => ({...p, address: false}));
+                          }
                         }}
                       />
                       {formErrors.address && (

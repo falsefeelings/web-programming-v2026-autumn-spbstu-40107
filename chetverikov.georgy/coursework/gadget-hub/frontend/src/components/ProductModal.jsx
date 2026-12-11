@@ -12,15 +12,21 @@ export default function ProductModal({product, onClose}) {
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (!product) return;
+    if (!product) {
+      return;
+    }
     const onKeyDown = (e) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [product, onClose]);
 
-  if (!product) return null;
+  if (!product) {
+    return null;
+  }
 
   const qty = getItemQuantity(product.id);
 

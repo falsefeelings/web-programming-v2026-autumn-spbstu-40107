@@ -72,7 +72,9 @@ export default function LoginPage() {
               value={username}
               onChange={(e) => {
                 setUsername(e.target.value);
-                if (errors.username) setErrors((p) => ({...p, username: ''}));
+                if (errors.username) {
+                  setErrors((p) => ({...p, username: ''}));
+                }
               }}
             />
             {errors.username && (
@@ -91,7 +93,9 @@ export default function LoginPage() {
               value={password}
               onChange={(e) => {
                 setPassword(e.target.value);
-                if (errors.password) setErrors((p) => ({...p, password: ''}));
+                if (errors.password) {
+                  setErrors((p) => ({...p, password: ''}));
+                }
               }}
             />
             {errors.password && (

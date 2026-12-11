@@ -45,29 +45,35 @@ a {
   font-weight: 700;
   line-height: 1.2;
 }
+
 .h24 {
   font-size: 24px;
   font-weight: 700;
   line-height: 1.25;
 }
+
 .h20 {
   font-size: 20px;
   font-weight: 600;
   line-height: 1.3;
 }
+
 .h16 {
   font-size: 16px;
   font-weight: 600;
   line-height: 1.35;
 }
+
 .p16 {
   font-size: 16px;
   font-weight: 400;
 }
+
 .p14 {
   font-size: 14px;
   font-weight: 400;
 }
+
 .p12 {
   font-size: 12px;
   font-weight: 400;
@@ -94,7 +100,7 @@ a {
 
 .btn:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 3px rgba(22, 82, 240, 0.3);
+  box-shadow: 0 0 0 3px rgb(22 82 240 / 0.3);
 }
 
 .btn:disabled {
@@ -105,7 +111,11 @@ a {
 
 .btn-blue {
   background-color: var(--color-blue);
-  color: #ffffff;
+  color: #fff;
+}
+
+.card-actions .btn-blue {
+  width: 100%;
 }
 
 .btn-blue:hover:not(:disabled) {
@@ -118,7 +128,7 @@ a {
 
 .btn-pink {
   background-color: var(--color-pink);
-  color: #ffffff;
+  color: #fff;
 }
 
 .btn-pink:hover:not(:disabled) {
@@ -174,14 +184,14 @@ a {
   color: var(--color-text-muted);
 }
 
-.input-control:hover:not(:disabled) {
-  border-color: #b8c2d8;
+.input-control:focus {
+  background-color: #fff;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgb(22 82 240 / 0.14);
 }
 
-.input-control:focus {
-  background-color: #ffffff;
-  border-color: var(--color-blue);
-  box-shadow: 0 0 0 3px rgba(22, 82, 240, 0.14);
+.input-control:hover:not(:disabled) {
+  border-color: #b8c2d8;
 }
 
 .input-control.input-error {
@@ -217,7 +227,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: #ffffff;
+  background: #fff;
   border-bottom: 1px solid #eef1f6;
   height: 72px;
   display: flex;
@@ -244,7 +254,7 @@ a {
   height: 34px;
   border-radius: 10px;
   background: var(--color-blue);
-  color: #ffffff;
+  color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -295,7 +305,7 @@ a {
   padding: 0 6px;
   border-radius: var(--radius-pill);
   background-color: var(--color-blue);
-  color: #ffffff;
+  color: #fff;
   font-size: 12px;
   font-weight: 600;
 }
@@ -303,7 +313,7 @@ a {
 /* Подвал (Footer) */
 .site-footer {
   background-color: var(--color-footer-bg);
-  color: #ffffff;
+  color: #fff;
   padding: 40px 0;
   margin-top: 64px;
 }
@@ -326,14 +336,14 @@ a {
   gap: 10px;
   font-size: 20px;
   font-weight: 700;
-  color: #ffffff;
+  color: #fff;
 }
 
 .footer-logo-icon {
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: #ffffff;
+  background: #fff;
   color: var(--color-footer-bg);
   display: flex;
   align-items: center;
@@ -363,7 +373,7 @@ a {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.16);
+  background: rgb(255 255 255 / 0.16);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -378,7 +388,7 @@ a {
 
 /* Карточка товара (Product Card) */
 .product-card {
-  background: #ffffff;
+  background: #fff;
   border-radius: var(--radius-lg);
   padding: 16px;
   display: flex;
@@ -395,11 +405,7 @@ a {
   box-shadow: var(--shadow-card-hover);
 }
 
-.product-card:hover .product-title {
-  color: var(--color-blue);
-}
-
-.product-img-box {
+.product-card:hover .product-img-box {
   position: relative;
   width: 100%;
   height: 220px;
@@ -434,7 +440,7 @@ a {
   border-radius: var(--radius-pill);
   font-size: 12px;
   font-weight: 600;
-  color: #ffffff;
+  color: #fff;
 }
 
 .badge-new {
@@ -461,7 +467,7 @@ a {
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
-  word-break: break-word;
+  overflow-wrap: break-word;
   margin-bottom: 8px;
   transition: color 0.15s;
 }
@@ -484,10 +490,6 @@ a {
   margin-top: auto;
 }
 
-.card-actions .btn-blue {
-  width: 100%;
-}
-
 /* Контрол количества в карточке (+ / - и розовый бейдж "1 шт.") */
 .qty-row {
   display: flex;
@@ -501,7 +503,7 @@ a {
   height: 42px;
   border-radius: var(--radius-sm);
   background-color: var(--color-pink);
-  color: #ffffff;
+  color: #fff;
   font-size: 14px;
   font-weight: 500;
   display: inline-flex;
@@ -546,7 +548,7 @@ a {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(17, 34, 102, 0.45);
+  background: rgb(17 34 102 / 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -555,7 +557,7 @@ a {
 }
 
 .modal-window {
-  background: #ffffff;
+  background: #fff;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-modal);
   position: relative;

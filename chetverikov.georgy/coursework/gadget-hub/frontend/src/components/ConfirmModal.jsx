@@ -10,17 +10,25 @@ export default function ConfirmModal({
   onCancel,
 }) {
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      return;
+    }
     const onKey = (e) => {
       if (e.key === 'Escape') {
-        onCancel ? onCancel() : onConfirm();
+        if (onCancel) {
+          onCancel();
+        } else {
+          onConfirm();
+        }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onCancel, onConfirm]);
 
-  if (!open) return null;
+  if (!open) {
+    return null;
+  }
 
   return (
     <div className="modal-backdrop" onClick={onCancel || onConfirm}>

@@ -5,7 +5,9 @@ export default function Carousel({products, onOpenModal}) {
   const [startIndex, setStartIndex] = useState(0);
   const visibleCount = 3;
 
-  if (!products.length) return null;
+  if (!products.length) {
+    return null;
+  }
 
   const handlePrev = () => {
     setStartIndex((prev) => (prev - 1 + products.length) % products.length);
